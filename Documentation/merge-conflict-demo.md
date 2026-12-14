@@ -2,7 +2,7 @@
 
 
 
-Original content: This file is created to practise Git merge conflict resolution.
+Original content: Updated by conflict branch 2.
 
 
 
